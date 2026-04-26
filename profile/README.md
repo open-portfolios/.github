@@ -1,0 +1,11 @@
+# Open Portfolios Community
+
+![Contributions](https://shields.io/badge/Contributions-Open-green)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?logo=redis&logoColor=white)
+![Taskfile](https://img.shields.io/badge/Taskfile-29BEB0?logo=task&logoColor=white)
+
+**Welcome to Open Portfolios** – a community-driven space where job seekers showcase their best work. Whether you're building demo projects, sharing code snippets, or polishing your portfolio, you're welcome to contribute, create new repositories, and collaborate. Everyone – from beginners to seasoned developers – is invited to join, learn, and grow together. Let's help each other land great opportunities. 
+
+**Contributions of all kinds are warmly welcomed!**
