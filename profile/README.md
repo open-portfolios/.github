@@ -1,6 +1,6 @@
 # Open Portfolios Community
 
-![Contributions](https://shields.io/badge/Contributions-Open-green)
+[![Idea Discussion](https://shields.io/badge/Idea_Discussion-Open-green)](https://github.com/orgs/open-portfolios/discussions/new?category=ideas)
 [![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)](https://go.dev)
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![Redis](https://img.shields.io/badge/Redis-FF4438?logo=redis&logoColor=white)](https://redis.io/)
